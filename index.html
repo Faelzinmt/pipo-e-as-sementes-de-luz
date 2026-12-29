@@ -12,6 +12,7 @@
   <meta property="og:title" content="Pipo e as Sementes de Luz — Jogo de plataforma">
   <meta property="og:description" content="Ajude Pipo a recuperar as sementes de luz em 24 fases por três mundos. Jogue grátis no navegador.">
   <meta property="og:url" content="https://faelzinmt.github.io/pipo-e-as-sementes-de-luz/">
+  <meta property="og:image" content="https://faelzinmt.github.io/pipo-e-as-sementes-de-luz/sapo.svg">
   <meta name="twitter:card" content="summary">
   <title>Pipo e as Sementes de Luz — Jogo de plataforma grátis</title>
   <script type="application/ld+json">
@@ -41,7 +42,7 @@
     .wrap { width: min(960px, calc(100% - 36px)); margin-inline: auto; }
     header { padding: 22px 0; }
     .brand { display: flex; align-items: center; gap: 10px; font-weight: 850; }
-    .frog { display: grid; width: 40px; height: 40px; place-items: center; border: 2px solid #193c35; border-radius: 13px; background: #c7e58c; font-size: 23px; }
+    .frog { display: block; width: 44px; height: 44px; border: 2px solid #193c35; border-radius: 13px; object-fit: cover; }
     main { min-height: 68vh; display: grid; align-items: center; padding: 54px 0 76px; background: linear-gradient(135deg, #e3f0dc, #d4ebd9 58%, #f6e8c8); }
     .content { max-width: 690px; }
     .eyebrow { display: inline-block; margin-bottom: 14px; padding: 7px 12px; border: 1px solid #a9c7a4; border-radius: 999px; color: #376e50; background: #f8fbef; font-size: 12px; font-weight: 850; letter-spacing: .08em; text-transform: uppercase; }
@@ -64,7 +65,7 @@
 </head>
 <body>
   <header class="wrap">
-    <div class="brand"><span class="frog" aria-hidden="true">🐸</span><span>Pipo e as Sementes de Luz</span></div>
+    <div class="brand"><img class="frog" src="sapo.svg" alt=""><span>Pipo e as Sementes de Luz</span></div>
   </header>
   <main>
     <section class="wrap content" aria-labelledby="title">

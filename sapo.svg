@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" shape-rendering="crispEdges">
+  <rect width="1080" height="1080" fill="#9bd99a"/>
+  <g fill="#09291c">
+    <path d="M290 290h150v50H290zM640 290h150v50H640z"/>
+    <path d="M240 340h50v250h-50zM440 340h50v100h-50zM590 340h50v100h-50zM790 340h50v250h-50z"/>
+    <path d="M340 390h50v50h-50zM690 390h50v50h-50z"/>
+    <path d="M440 390h200v50H440z"/>
+    <path d="M340 540h400v50H340z"/>
+    <path d="M290 590h50v50h-50zM740 590h50v50h-50z"/>
+    <path d="M240 640h50v150h-50zM340 690h50v50h-50zM690 690h50v50h-50zM790 640h50v150h-50z"/>
+    <path d="M390 740h50v50h-50zM490 740h100v50H490zM640 740h50v50h-50z"/>
+  </g>
+  <g fill="#68e51f">
+    <path d="M390 340h50v100h-50zM640 340h50v100h-50z"/>
+    <path d="M290 440h500v100H290z"/>
+    <path d="M290 540h50v50h-50zM740 540h50v50h-50z"/>
+    <path d="M340 590h100v50H340zM640 590h100v50H640z"/>
+    <path d="M290 640h50v100h-50zM740 640h50v100h-50z"/>
+  </g>
+  <g fill="#fff">
+    <path d="M290 340h100v50H290zM690 340h100v50H690z"/>
+    <path d="M290 390h50v50h-50zM740 390h50v50h-50z"/>
+  </g>
+  <g fill="#e1f6a8">
+    <path d="M440 590h200v50H440z"/>
+    <path d="M390 640h300v50H390zM390 690h300v50H390z"/>
+  </g>
+  <g fill="#078b2c">
+    <path d="M290 740h100v50H290zM690 740h100v50H690z"/>
+  </g>
+</svg>
