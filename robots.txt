@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://faelzinmt.github.io/pipo-e-as-sementes-de-luz/sitemap.xml
